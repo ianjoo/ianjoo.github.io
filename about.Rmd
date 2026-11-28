@@ -16,6 +16,9 @@ knitr::opts_chunk$set(echo = FALSE)
 
 * I obtained my doctoral degree at the [Hong Kong Polytechnic University](https://www.polyu.edu.hk/) under the supervision of Dr. [Yu-Yin Hsu](https://sites.google.com/site/youyinxu/) and the co-supervision of Prof. [David Chor Shing Li](https://scholar.google.com/citations?user=dzmp5e4AAAAJ). 
 
-* Currently, I am focusing on building and analyzing [Phonotacticon](https://zenodo.org/records/10623743), a cross-linguistic database of phonotactic information.
+* Currently, I am involved in several projects.
+  * Building and analyzing [Phonotacticon](https://zenodo.org/records/10623743), a cross-linguistic database of spoken-language phonotactics.
+  * Writing a reference grammar of [Galela](https://glottolog.org/resource/languoid/id/gale1259), a North Halmaheran lect spoken in Halmahera, Indonesia.
+  * Description and analysis of the Hokkaido variety of the Japanese Sign Language.
 
-* While not doing research, I enjoy hiking, painting, traveling, playing tennis, reading novels, and watching Disney films.
+* When not doing research, I enjoy hiking, painting, traveling, playing tennis, reading novels, and listening to music.

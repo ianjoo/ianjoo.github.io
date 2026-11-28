@@ -7,6 +7,6 @@ site: distill::distill_website
 knitr::opts_chunk$set(echo = FALSE)
 ```
 
-![](profile.jpg){ width=5cm }
+![](profile.png){ width=5cm }
 
 Welcome to the website of Ian Joo, a linguistic typologist.
