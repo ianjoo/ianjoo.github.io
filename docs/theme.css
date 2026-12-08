@@ -115,7 +115,16 @@ d-title {
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
-  height: 500px;
+  height: 400px;
+  color: white;
+}
+
+d-title::after {
+  content: "Background: Otaru Snow Light Path Festival";
+  position: absolute;
+  right: 16px;
+  bottom: 10px;
+  font-size: 12px;
   color: white;
 }
 
