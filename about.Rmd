@@ -2,8 +2,10 @@
 title: "About"
 ---
 
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = FALSE)
+```{css, echo=FALSE}
+d-title {
+  background-image: url(SnowLight2.jpg);
+}
 ```
 
 * My name is **Ian Joo** (주이안 in Korean, 朱易安 in Chinese). My last name, Joo, is pronounced [tɕʰù]. My first name, Ian, is pronounced [i.an], and has the meaning of ease (<em>i</em>) and comfort (<em>an</em>).

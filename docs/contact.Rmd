@@ -2,8 +2,9 @@
 title: "Contact"
 ---
 
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = FALSE)
+```{css, echo=FALSE}
+d-title {
+  background-image: url(SnowLight5.jpg);
+}
 ```
-
 E-mail: joo@res.otaru-uc.ac.jp

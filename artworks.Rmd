@@ -2,8 +2,10 @@
 title: "Artworks"
 ---
 
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = FALSE)
+```{css, echo=FALSE}
+d-title {
+  background-image: url(SnowLight3.jpg);
+}
 ```
 
 The head of a Buddha sculpture embedded in a tree (Ayutthaya, Thailand)

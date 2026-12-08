@@ -85,17 +85,17 @@ All rows must end with a semi-colon.                      */
   
   .distill-site-header {
     --title-size:       18px;
-    --text-color:       skyblue;
+    --text-color:       black;
       --text-size:        15px;
-    --hover-color:      skyblue;
+    --hover-color:      black;
     --bkgd-color:       white;
   }
 
 .distill-site-footer {
   --text-color:       rgba(255, 255, 255, 0.8);
   --text-size:        15px;
-  --hover-color:      skyblue;
-  --bkgd-color:       skyblue;
+  --hover-color:      black;
+  --bkgd-color:       black;
 }
 
 /*-- Additional custom styles --*/
@@ -111,11 +111,11 @@ All rows must end with a semi-colon.                      */
 }
 
 d-title {
-  background-image: url(Otaru.JPG);
+  background-image: url(SnowLight1.jpg);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
-  height: 400px;
+  height: 500px;
   color: white;
 }
 
